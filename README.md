@@ -1,7 +1,7 @@
 # Passive Acoustic Emission Monitoring of Plant Stress Responses
 
 [**Passive Acoustic Emission Monitoring of Plant Stress Responses: System Characterisation and Experimental Validation**](paper/Passive_Acoustic_Emission_Monitoring_of_Plant_Stress_Responses.pdf)
-– C. Bellmann, J. Hübke, THA Augsburg, Projekt I1, 2026.
+– C. D. Bellmann, J. Hübke, THA Augsburg, Projekt I1, 2026.
 
 [![Seite 1](docs/.gitbook/assets/paper-seite-1.png)](paper/Passive_Acoustic_Emission_Monitoring_of_Plant_Stress_Responses.pdf)
 
