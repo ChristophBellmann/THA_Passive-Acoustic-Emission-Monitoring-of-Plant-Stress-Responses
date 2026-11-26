@@ -1,7 +1,7 @@
 # Sprechzettel — Abschlusspräsentation Projekt I1
 
 **Passive akustische Emissions-Überwachung von Pflanzenstress**
-Christoph Bellmann · TH Augsburg · Systems Engineering
+Christoph Dietrich Bellmann · TH Augsburg · Systems Engineering
 
 > Ein Abschnitt pro Folie. Fett = Kernaussage, die auf jeden Fall fallen muss.
 > Zeitrichtwert gesamt: ~12–15 min (≈ 1 min/Folie, Kernfolien 7/8 etwas länger).

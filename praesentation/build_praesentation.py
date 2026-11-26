@@ -175,7 +175,7 @@ textbox(s, Inches(0.9), Inches(2.15), Inches(11.6), Inches(2.2),
          [("Systemcharakterisierung und experimentelle Validierung", 22,
            RGBColor(0xCF, 0xDE, 0xEA), False, True)]], space_after=8)
 textbox(s, Inches(0.9), Inches(4.85), Inches(11.5), Inches(1.2),
-        [[("Christoph Bellmann  ·  Julian Hübke", 20, WHITE, True)],
+        [[("Christoph Dietrich Bellmann  ·  Julian Hübke", 20, WHITE, True)],
          [("Technische Hochschule Augsburg  ·  Systems Engineering", 15,
            RGBColor(0xCF, 0xDE, 0xEA))],
          [("christoph.bellmann@tha.de  ·  julianhuebke@tha.de", 13,
@@ -496,7 +496,7 @@ bullets(s, Inches(0.95), Inches(3.0), Inches(11.4), Inches(3.0), [
         RGBColor(0xDD, 0xE8, 0xF1)),
 ], size=18, gap=14)
 textbox(s, Inches(0.95), Inches(6.15), Inches(11), Inches(0.9),
-        [[("Christoph Bellmann · Julian Hübke  ·  THA Augsburg", 15,
+        [[("Christoph Dietrich Bellmann · Julian Hübke  ·  THA Augsburg", 15,
            RGBColor(0xBF, 0xD3, 0xE6))],
          [("Daten, Code und Paper: src/characterization/  (Rohdaten via git-LFS)", 13,
            RGBColor(0x9F, 0xB8, 0xCE))]], space_after=4)
